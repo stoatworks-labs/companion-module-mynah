@@ -25,12 +25,12 @@ you'd rather pick from dropdowns.
 
 ## Download
 
-**[v1.1.2](https://github.com/stoatworks-labs/companion-module-mynah/releases/tag/v1.1.2)**
+**[v1.1.3](https://github.com/stoatworks-labs/companion-module-mynah/releases/tag/v1.1.3)**
 
 This release contains:
 
-- [`companion-module-mynah-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-mynah/releases/latest/download/companion-module-mynah-pkg.tgz) — npm package, 36 KB
-- [`mynah-1.1.2.tgz`](https://github.com/stoatworks-labs/companion-module-mynah/releases/download/v1.1.2/mynah-1.1.2.tgz) — npm package, 36 KB
+- [`companion-module-mynah-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-mynah/releases/latest/download/companion-module-mynah-pkg.tgz) — npm package, 37 KB
+- [`mynah-1.1.3.tgz`](https://github.com/stoatworks-labs/companion-module-mynah/releases/download/v1.1.3/mynah-1.1.3.tgz) — npm package, 37 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-mynah/releases](https://github.com/stoatworks-labs/companion-module-mynah/releases).
 
